@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/mark.png" alt="MEOW 2 MIDI" width="128">
+  <img src="public/brand.png" alt="MEOW 2 MIDI — Audio to MIDI Converter" width="480">
 </p>
 
 # MEOW 2 MIDI
@@ -23,8 +23,9 @@ Fertige Pakete: [github.com/IssyMeow/meow-2-midi/releases](https://github.com/Is
 
 - `MEOW-2-MIDI-1.0.0-linux-x86_64.AppImage`
 - `MEOW-2-MIDI-1.0.0-linux-amd64.deb`
-- `MEOW-2-MIDI-1.0.0-windows-setup.exe`
 - `MEOW-2-MIDI-1.0.0-windows-portable.exe`
+
+Für Windows gibt es keine Installation. Die portable Datei starten, fertig.
 
 ## Pakete
 
@@ -32,10 +33,9 @@ Die Veröffentlichung enthält:
 
 - Linux AppImage
 - Debian-Paket amd64 (`.deb`)
-- Windows-Installer
 - Windows portable
 
-Das App-Symbol ist das Katzenlogo.
+Das App-Symbol ist das komplette Bild oben, nicht nur der Katzenkopf.
 
 ## Selbst bauen
 
@@ -45,7 +45,7 @@ npm install
 cd desktop && npm install
 cd ..
 npx vite build --config vite.desktop.config.ts
-cd desktop && npx electron-builder --linux AppImage deb --win nsis portable --x64
+cd desktop && npx electron-builder --linux AppImage deb --win portable --x64
 ```
 
 Das Stem-Modell (HTDemucs, etwa 173 MB) liegt nicht im Git, weil es das Dateilimit sprengt. `scripts/fetch-stem-model.mjs` holt es. Die fertigen Pakete haben es schon dabei.
