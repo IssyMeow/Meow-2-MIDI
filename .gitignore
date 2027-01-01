@@ -1,0 +1,13 @@
+node_modules/
+desktop/node_modules/
+desktop/dist/
+desktop/www/
+.vercel/
+screenshots/
+artifacts/
+*.AppImage
+*.deb
+public/models/*.onnx
+.grok/
+dist/
+*.log

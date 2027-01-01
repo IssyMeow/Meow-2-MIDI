@@ -1,0 +1,81 @@
+{
+  "name": "meow2midi",
+  "productName": "MEOW 2 MIDI",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.cjs",
+  "description": "Audio to MIDI, offline.",
+  "author": {
+    "name": "MeowTunes Records Tools",
+    "email": "247382999+IssyMeow@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/IssyMeow/meow-2-midi",
+  "devDependencies": {
+    "electron": "35.7.5",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "records.meowtunes.meow2midi",
+    "productName": "MEOW 2 MIDI",
+    "asar": true,
+    "asarUnpack": [
+      "www/models/**/*",
+      "www/ort/**/*",
+      "vendor/**/*",
+      "node_modules/onnxruntime-node/bin/**/*",
+      "node_modules/onnxruntime-common/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "stem.cjs",
+      "vendor/**/*",
+      "www/**/*",
+      "build/icon.png",
+      "node_modules/onnxruntime-node/**/*",
+      "!node_modules/onnxruntime-node/bin/napi-v6/darwin/**",
+      "!node_modules/onnxruntime-node/bin/napi-v6/linux/arm64/**",
+      "!node_modules/onnxruntime-node/bin/napi-v6/win32/arm64/**",
+      "node_modules/onnxruntime-common/**/*"
+    ],
+    "linux": {
+      "target": [
+        { "target": "AppImage", "arch": ["x64"] },
+        { "target": "deb", "arch": ["x64"] }
+      ],
+      "category": "AudioVideo",
+      "icon": "build/icon.png",
+      "maintainer": "MeowTunes Records Tools <247382999+IssyMeow@users.noreply.github.com>",
+      "synopsis": "Audio to MIDI converter",
+      "artifactName": "MEOW-2-MIDI-${version}-linux-${arch}.${ext}"
+    },
+    "deb": {
+      "artifactName": "MEOW-2-MIDI-${version}-linux-amd64.deb"
+    },
+    "win": {
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "MEOW-2-MIDI-${version}-windows-setup.${ext}",
+      "installerIcon": "build/icon.png",
+      "uninstallerIcon": "build/icon.png"
+    },
+    "portable": {
+      "artifactName": "MEOW-2-MIDI-${version}-windows-portable.${ext}"
+    }
+  },
+  "dependencies": {
+    "onnxruntime-node": "^1.31.1"
+  }
+}
