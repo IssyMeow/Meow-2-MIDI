@@ -369,9 +369,8 @@ export function Studio() {
       }}
     >
       <div className="relative mx-auto flex max-w-6xl flex-col gap-3 px-5 pt-10 pb-8">
-        <header className="flex flex-col gap-3">
-          <img className="brand" src={brandUrl} alt="MEOW 2 MIDI" />
-          <div className="flex items-start gap-3">
+        <header className="flex items-start gap-3">
+          <img className="mark" src={brandUrl} alt="" />
           <div className="min-w-0">
             <h1 className="text-lg leading-none font-bold tracking-[0.18em] text-white sm:text-[22px]">MEOW 2 MIDI</h1>
             <p className="mt-1 max-w-xl text-xs leading-relaxed text-white/70">{text.tagline}</p>
@@ -386,7 +385,6 @@ export function Studio() {
             <Rubber className="rubber-fit" pressed={lang === "en"} onClick={() => setLang("en")}>
               EN
             </Rubber>
-          </div>
           </div>
         </header>
 
