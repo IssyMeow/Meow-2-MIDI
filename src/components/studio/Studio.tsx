@@ -7,7 +7,7 @@ import { StudioPlayer } from "@/lib/audio/synth";
 import { SOUND_IDS, TRACK_IDS, type Analysis, type Note, type SoundId, type TrackId } from "@/lib/audio/types";
 import { copy, APP_VERSION, type Lang } from "@/lib/i18n";
 import { downloadBlob, encodeMidi } from "@/lib/midi/write";
-import brandUrl from "../../../public/brand.png";
+import brandUrl from "@/assets/brand.png";
 
 type Phase = "empty" | "ready" | "analyzing" | "done";
 type Loaded = { buffer: AudioBuffer; mono: Float32Array; sampleRate: number };
